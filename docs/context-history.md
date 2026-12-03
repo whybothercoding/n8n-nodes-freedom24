@@ -215,7 +215,7 @@ Before finalizing any changes, ensure:
   worse than the crash it replaced (nothing ran before). Closed with
   `npm ci --ignore-scripts` on that leg instead — strictly safer than
   either prior state. Canonical pattern (with this hardening included) now
-  lives in `systems/npm-dependency-policy/reference/ci-npm-pin-snippet.yml`;
+  lives in `reference/systems/npm-dependency-policy/reference/ci-npm-pin-snippet.yml`;
   same bug + same fix also applied to `n8n-nodes-beehiiv/ci.yml`.
 - [ ] **Don't tighten `engines.node`.** It is deliberately `>=20.0.0`, a
   permissive floor, not an oversight. This package's real runtime is whatever

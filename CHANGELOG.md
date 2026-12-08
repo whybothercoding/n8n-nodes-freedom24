@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.2.7] - 2026-12-08
+
+n8n 3.x compatibility release. No runtime behaviour changes: the node's requests, operations and
+credentials are unchanged from 0.2.6.
+
+1. **Dev tooling moved to `@n8n/node-cli` 1.x** (`^1.4.1`); 0.x invoked `npx n8n`, which is gone
+   in n8n 3.0. `npm run dev` now runs n8n in the official Docker/Podman image.
+2. **Typechecked against `n8n-workflow` 3.x** (`^3.4.1`, was `^2.1.0`). The published package was
+   verified to load and register on n8n 3.4.1.
+3. **Codex category `Finance` → `Finance & Accounting`**, as required by the new
+   valid-node-categories lint rule.
+4. **README:** install note for self-hosted n8n 3.x, where unverified community packages are off by
+   default (`N8N_UNVERIFIED_PACKAGES_ENABLED=true` is needed to install from npm).
+
 ## [0.2.6] - 2026-09-11
 
 Fixes the broken "v2" request path found while migrating a downstream trading system's T09

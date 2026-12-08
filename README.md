@@ -26,6 +26,8 @@ Freedom24 is a trading platform by Freedom Finance, providing access to global s
 
 Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n community nodes documentation.
 
+On self-hosted n8n 3.x, unverified community packages are disabled by default (`N8N_UNVERIFIED_PACKAGES_ENABLED=false`). To install this package from npm, set `N8N_UNVERIFIED_PACKAGES_ENABLED=true` in the n8n environment and restart n8n.
+
 ## Operations
 
 The node supports the following operations organized by resource:
@@ -103,7 +105,7 @@ Payload construction lives in pure functions with no `IExecuteFunctions` depende
 
 ## Compatibility
 
-Built against `n8n-workflow ^2.1.0`. Requires Node.js ≥ 20.
+Built against `n8n-workflow ^3.4.1` (n8n 3.x). Requires Node.js ≥ 20.
 
 ## Resources
 
@@ -120,6 +122,9 @@ Built against `n8n-workflow ^2.1.0`. Requires Node.js ≥ 20.
 - **Watch**: `npm run build:watch`
 - **Test**: `npm test` — Vitest, fully offline (no live API calls; see below)
 - **Type check**: `npm run typecheck`
+- **Dev**: `npm run dev` — n8n with this node loaded (requires Docker/Podman)
+
+`npm run dev` (`n8n-node dev`, `@n8n/node-cli` 1.x) runs n8n in the official Docker/Podman image, so Docker or Podman must be installed and running. n8n data persists in a per-image volume (`n8n-node-cli-data-<image>`), not `~/.n8n-node-cli/.n8n`. To develop against an n8n you run yourself, use `n8n-node dev --external-n8n`; `--custom-user-folder` only applies in that mode.
 
 ### Testing
 

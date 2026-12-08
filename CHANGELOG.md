@@ -30,7 +30,7 @@ this fix is trusted in production.
 
 ## [0.2.5] - 2026-09-10
 
-Fixes two request-routing defects found while migrating IndieGoWeb's live trading workflows
+Fixes two request-routing defects found while migrating live trading workflows
 (a downstream trading system) off hand-rolled HMAC signing onto this node's `Freedom24Api` credential —
 until now this package had never actually been wired into a workflow, only installed for its
 credential type.

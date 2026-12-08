@@ -29,8 +29,8 @@ export type AuthContext =
  * How a command is routed. There is no working `/api/v2/cmd/{command}` shape under this header-
  * HMAC auth scheme — confirmed live 2026-09-11 (T09 migration testing): every command through
  * that path returns "Invalid signature provided" regardless of auth correctness, matching this
- * repo's own prior documented finding for the sibling `investing-private` system (its CLAUDE.md
- * flags `tradernet.com/api/v2/cmd/{command}` as a known-wrong URL for exactly this reason). Both
+ * prior documented finding in a sibling downstream trading system (its notes
+ * flag `tradernet.com/api/v2/cmd/{command}` as a known-wrong URL for exactly this reason). Both
  * 'fixedV2' and 'fixedV1' therefore resolve to the same plain `/api/{command}` endpoint — the
  * strategy name is kept (rather than collapsed to one value) only so each mutating operation's
  * call site still documents which endpoint family it always used, with no functional difference
